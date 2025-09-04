@@ -1,0 +1,28 @@
+package org.model;
+
+public class Filme {
+    private String titulo;
+    private int duracao; // em minutos
+
+    public Filme() {
+        this.titulo = "";
+        this.duracao = 0;
+    }
+
+    public Filme(String titulo, int duracao) {
+        this.titulo = titulo;
+        this.duracao = duracao;
+    }
+
+    // Getters e Setters
+    public String getTitulo() { return titulo; }
+    public void setTitulo(String titulo) { this.titulo = titulo; }
+    public int getDuracao() { return duracao; }
+    public void setDuracao(int duracao) { this.duracao = duracao; }
+
+    @Override
+    public String toString() {
+        return "Filme: " + titulo + " (" + duracao + " min)";
+    }
+
+}
